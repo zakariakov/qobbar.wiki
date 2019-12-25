@@ -1,4 +1,4 @@
-configured using this name 'Pager'.
+### configured using this name 'Pager'.
 
 - ActiveBackground    <string>  default  window highlight
 - ActiveAlpha         <int>     0-to-255 default=255
@@ -12,3 +12,19 @@ configured using this name 'Pager'.
                               NOTE: The desktop name needs to match the name configured by the WM
                               You can get a list of the defined desktops using:
                               $ xprop -root _NET_DESKTOP_NAMES
+### Common properties
+
+- Background			<string>  color Hex or xrdb.color<num>
+- Foreground			<string>  color Hex or xrdb.color<num>
+- Underline			<string>  color Hex or xrdb.color<num>
+- Overline			<string>  color Hex or xrdb.color<num>
+                                      to get color from Xresource
+                                      ex: 'Background=xrdb.background'
+                                      ex: 'Overline=xrdb.color5'
+
+- Border        <int>     default=0
+- BorderRadius  <int>     default 0
+- Alpha         <int>     0-to-255 default=255
+- FontName      <string>  default parent fontfamily
+- FontSize      <int>     default parent font size
+- FontBold      <bool>    default  window fontbold
