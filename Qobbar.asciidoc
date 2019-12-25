@@ -1,4 +1,4 @@
-# Welcome to the qobbar wiki!
+## Welcome to the qobbar wiki!
 
 ##  Dependencies
 
@@ -13,6 +13,18 @@
 *     libQt5Core
 *     libGL
 *     libpthread
+
+## Building from source
+
+ $ git clone https://github.com/zakariakov/qobbar.git
+ $ cd qobbar
+ $ qmake
+ $ make
+ $ sudo make install
+
+##Uninstalling
+
+ $ cd qobbar && sudo make uninstall
 
 ## Configuration
 
