@@ -5,6 +5,7 @@
     * [Panel](./Module:-Panel)
     * [Pager](./Module:-Pager)
     * [Taskbar](./Module:-Taskbar)
+    * [Status](./Module:-Status)
     * [Conky](./Module:-Conky)
     * [ActiveWindow](./Module:-ActiveWindow)
 - Example:
