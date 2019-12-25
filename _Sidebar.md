@@ -1,6 +1,9 @@
 - [Home](./Home)
-    * [Compiling](./Compiling)
+    * [Configuration](./Configuration)
 - Modules:
-    * [alsa](./Module:-alsa)
-    * [backlight](./Module:-backlight)
-    * [battery](./Module:-battery)
+    * [Custom variables](./Module:-Custom variables)
+    * [Panel](./Module:-Panel)
+    * [Pager](./Module:-Pager)
+    * [Taskbar](./Module:-Taskbar)
+    * [Conky](./Module:-Conky)
+    * [ActiveWindow](./Module:-ActiveWindow)
