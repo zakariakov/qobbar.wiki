@@ -13,19 +13,42 @@
                               You can get a list of the defined desktops using:
                               $ xprop -root _NET_DESKTOP_NAMES
 
+
 ### Common properties
 
-- Background			<string>  color Hex or xrdb.color<num>
-- Foreground			<string>  color Hex or xrdb.color<num>
-- Underline			<string>  color Hex or xrdb.color<num>
-- Overline			<string>  color Hex or xrdb.color<num>
-                                      to get color from Xresource
-                                      ex: 'Background=xrdb.background'
-                                      ex: 'Overline=xrdb.color5'
+~~~dosini
 
-- Border        <int>     default=0
-- BorderRadius  <int>     default 0
-- Alpha         <int>     0-to-255 default=255
-- FontName      <string>  default parent fontfamily
-- FontSize      <int>     default parent font size
-- FontBold      <bool>    default  window fontbold
+;Background			<string>  color
+Background=xrdb.background
+
+;Foreground			<string>  color
+Foreground=xrdb.foreground
+
+;Underline			<string>  color
+;Underline color if Border > 0
+Underline=#B44B4B
+
+;Overline			<string>  color 
+;Underline color if Border > 0
+Overline=xrdb.color4
+
+; Border        <int>     default=0
+Border=2
+
+;BorderRadius  <int>     default 0
+;radius corners
+BorderRadius=4
+
+;Alpha         <int>     0-to-255 default=255
+;O full transparent 255 opac
+Alpha=255
+
+;FontName      <string>  default parent fontfamily
+FontName=Monospace
+
+;FontSize      <int>     default parent font size
+FontSize=9
+
+;FontBold      <bool>    default  window fontbold
+FontBold=false
+~~~ 
