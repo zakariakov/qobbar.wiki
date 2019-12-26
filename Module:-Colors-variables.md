@@ -1,5 +1,6 @@
 configured using this name 'Colors'.
 
+~~~ dosini
  ; You can create your own local variables, for example:
  [Colors]
  BgColor=#161925
@@ -11,3 +12,4 @@ configured using this name 'Colors'.
  Foreground=$FgColor
  [Cpu]
  Background=$Color2
+~~~
