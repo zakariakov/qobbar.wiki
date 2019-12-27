@@ -1,12 +1,23 @@
 
 ### configured using this name 'Taskbar'.
 
-- ActiveBackground    <string>  default  window highlight
-- ActiveAlpha         <int>     0-to-255 default=255
-- ActiveForeground    <string>  default  window highlightText
-- ActiveUnderline     <string>  color Hex or xrdb.color
-- ActiveOverline      <string>  color Hex or xrdb.color
+~~~dosini
+;ActiveBackground    <string>  default  window highlight color
+ActiveBackground=
 
+;ActiveAlpha         <int>     0-to-255 default=255
+ActiveAlpha=255
+
+;ActiveForeground    <string>  default  window highlightText color
+ActiveForeground=
+
+;ActiveUnderline     <string>  color Hex or xrdb.color
+ActiveUnderline=
+
+;ActiveOverline      <string>  color Hex or xrdb.color
+ActiveOverline=
+
+~~~
 
 ### Common properties
 
